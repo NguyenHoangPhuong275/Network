@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "Network Logger",
+    "version": "2.0",
+    "description": "Capture Fetch/XHR with full payload + response, save popup/blank pages to new tab",
+    "permissions": [
+        "sidePanel",
+        "debugger",
+        "tabs",
+        "downloads",
+        "webNavigation",
+        "storage",
+        "scripting",
+        "clipboardWrite"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    },
+    "action": {
+        "default_title": "Open Network Logger Side Panel"
+    }
+}
